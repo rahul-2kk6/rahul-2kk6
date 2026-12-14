@@ -105,18 +105,18 @@ Open to Open Source Contributions, collaborative projects, and building scalable
 ## 📊 GitHub Analytics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Rahul2245&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul2245&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rahul-2kk6&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahul-2kk6&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Rahul2245&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=rahul-2kk6&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rahul2245&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahul-2kk6&theme=tokyo-night&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Rahul2245&style=for-the-badge&color=blueviolet"/>
+<img src="https://komarev.com/ghpvc/?username=rahul-2kk6&style=for-the-badge&color=blueviolet"/>
 </p>
